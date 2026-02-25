@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lady Girl Design</title>
+    <style>
+        /* إعدادات الخلفية */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #ffe9f3 0%, #ffc1e3 100%);
+            overflow: hidden;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* حاوية النص */
+        .container {
+            text-align: center;
+        }
+
+        /* تصميم وحركة الاسم */
+        .lady-text {
+            font-size: 80px;
+            font-weight: bold;
+            color: #ff4d94;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            position: relative;
+            display: inline-block;
+            text-shadow: 3px 3px 15px rgba(255, 77, 148, 0.4);
+            /* استدعاء الحركة */
+            animation: ladyMove 3s ease-in-out infinite;
+        }
+
+        /* إضافة أيقونات صغيرة حول الاسم */
+        .lady-text::before, .lady-text::after {
+            content: '✨';
+            font-size: 30px;
+            position: absolute;
+            top: -10px;
+        }
+        .lady-text::before { left: -50px; }
+        .lady-text::after { right: -50px; }
+
+        /* تعريف حركة الحركة (تموج مع نبض) */
+        @keyframes ladyMove {
+            0%, 100% {
+                transform: translateY(0) scale(1);
+                filter: hue-rotate(0deg);
+            }
+            50% {
+                transform: translateY(-25px) scale(1.1);
+                filter: hue-rotate(20deg); /* تغيير خفيف في درجات الوردي */
+                text-shadow: 0px 15px 30px rgba(255, 77, 148, 0.6);
+            }
+        }
+
+        /* تفاعل بسيط عند تمرير الماوس */
+        .lady-text:hover {
+            color: #ffffff;
+            -webkit-text-stroke: 2px #ff4d94;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="lady-text">Lady Girl</div>
+    </div>
+
+</body>
+</html>
